@@ -1,16 +1,16 @@
 {
-    "version": "1.1.1",
+    "version": "1.1.2",
     "description": "CLI de facturacion electronica de Ecuafact para Ecuador (SRI): emite, valida, sigue y descarga comprobantes desde la terminal, desde archivos JSON, XML, CSV o Excel, o vigilando una carpeta.",
     "homepage": "https://docs.mynexusapi.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.1/ecuafact-1.1.1-win-x64.zip",
-            "hash": "f59fa9305ca04ec415b89d2bb37dbc1194bd3a289426dee6e5c97d620cf429a8"
+            "url": "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.2/ecuafact-1.1.2-win-x64.zip",
+            "hash": "4850d29097335bbb959bd53d1f0797eedfddbcab368bead17eafc1c7f72a183e"
         },
         "arm64": {
-            "url": "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.1/ecuafact-1.1.1-win-arm64.zip",
-            "hash": "7b1f67d19742bf9f40d5cc326ce65c7284d8ebef67f37260d0bdde209605fdfa"
+            "url": "https://github.com/Ecuanexus/ecuafact-cli/releases/download/v1.1.2/ecuafact-1.1.2-win-arm64.zip",
+            "hash": "22c10b449a8a314ae3363db492fd25133d9e686171855991faeb2d020ffe800b"
         }
     },
     "bin": "ecuafact.exe",
